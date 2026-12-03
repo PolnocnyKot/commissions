@@ -1,10 +1,18 @@
 {
-  "updatedAt": "2026-12-02T20:10:04.057Z",
+  "updatedAt": "2026-12-03T23:50:34.747Z",
   "query": "artist:polnocnykot, -rating:explicit",
   "perPage": 50,
   "maxPages": 50,
-  "count": 516,
+  "count": 517,
   "images": [
+    {
+      "id": 3942524,
+      "thumb": "https://derpicdn.net/img/2026/12/3/3942524/thumb.jpg",
+      "full": "https://derpicdn.net/img/view/2026/12/3/3942524.jpg",
+      "link": "https://derpibooru.org/images/3942524",
+      "width": 2594,
+      "height": 3200
+    },
     {
       "id": 3941952,
       "thumb": "https://derpicdn.net/img/2026/12/2/3941952/thumb.jpg",
